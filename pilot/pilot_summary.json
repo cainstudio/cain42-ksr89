@@ -1,0 +1,215 @@
+{
+  "pilot_seeds": [
+    9700,
+    9701,
+    9702,
+    9703
+  ],
+  "wall_s": 217.8,
+  "determinism_ok": true,
+  "arms": {
+    "FULL_LATENT_SYNTH_META": {
+      "held_mean": 0.5395833333333333,
+      "held_late": 0.4479166666666667,
+      "ncd_admit_rate": 0.40454545454545454,
+      "ncd_repair_rate": 0.31363636363636366,
+      "ncd_repaired_total": 9,
+      "ncd_admitted_total": 13,
+      "ncd_count_total": 38,
+      "transfer_mean": 0.65625,
+      "transfer_compounding_mean": 0.5520833333333333,
+      "transfer_ncd_repair_rate": 0.25,
+      "synthesized_ops_admitted": 0.75,
+      "latent_ops_admitted": 4.5,
+      "cost_units_mean": 1958469709.25,
+      "cost_per_solved_mean": 22420876.583021794,
+      "wall_s_mean": 34.07425
+    },
+    "HUMAN_KSR85_META": {
+      "held_mean": 0.48124999999999996,
+      "held_late": 0.35937500000000006,
+      "ncd_admit_rate": 0.03571428571428571,
+      "ncd_repair_rate": 0.03571428571428571,
+      "ncd_repaired_total": 1,
+      "ncd_admitted_total": 1,
+      "ncd_count_total": 44,
+      "transfer_mean": 0.6614583333333334,
+      "transfer_compounding_mean": 0.5625,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_admitted": 0.0,
+      "latent_ops_admitted": 0.0,
+      "cost_units_mean": 1517331469.25,
+      "cost_per_solved_mean": 19418546.820075758,
+      "wall_s_mean": 25.289749999999998
+    },
+    "FROZEN_8_ACTIONS": {
+      "held_mean": 0.4604166666666667,
+      "held_late": 0.328125,
+      "ncd_admit_rate": 0.0,
+      "ncd_repair_rate": 0.0,
+      "ncd_repaired_total": 0,
+      "ncd_admitted_total": 0,
+      "ncd_count_total": 55,
+      "transfer_mean": 0.6614583333333334,
+      "transfer_compounding_mean": 0.5625,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_admitted": 0.0,
+      "latent_ops_admitted": 0.0,
+      "cost_units_mean": 1056573504.75,
+      "cost_per_solved_mean": 13313862.737717751,
+      "wall_s_mean": 14.17825
+    },
+    "NO_REPAIR": {
+      "held_mean": 0.4604166666666667,
+      "held_late": 0.32291666666666663,
+      "ncd_admit_rate": 0.0,
+      "ncd_repair_rate": 0.0,
+      "ncd_repaired_total": 0,
+      "ncd_admitted_total": 0,
+      "ncd_count_total": 55,
+      "transfer_mean": 0.6614583333333334,
+      "transfer_compounding_mean": 0.5625,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_admitted": 0.0,
+      "latent_ops_admitted": 0.0,
+      "cost_units_mean": 757911955.0,
+      "cost_per_solved_mean": 9564540.78391821,
+      "wall_s_mean": 10.773249999999999
+    },
+    "RANDOM_ACTION_SYNTH": {
+      "held_mean": 0.5333333333333333,
+      "held_late": 0.40104166666666663,
+      "ncd_admit_rate": 0.30190295815295815,
+      "ncd_repair_rate": 0.2122113997113997,
+      "ncd_repaired_total": 9,
+      "ncd_admitted_total": 13,
+      "ncd_count_total": 42,
+      "transfer_mean": 0.6614583333333333,
+      "transfer_compounding_mean": 0.5625,
+      "transfer_ncd_repair_rate": 0.35,
+      "synthesized_ops_admitted": 0.0,
+      "latent_ops_admitted": 4.0,
+      "cost_units_mean": 1683305122.0,
+      "cost_per_solved_mean": 19846317.04795631,
+      "wall_s_mean": 21.67175
+    },
+    "RESET_SYNTH_EVERY_GEN": {
+      "held_mean": 0.5125,
+      "held_late": 0.38020833333333337,
+      "ncd_admit_rate": 0.1993506493506494,
+      "ncd_repair_rate": 0.11331168831168831,
+      "ncd_repaired_total": 4,
+      "ncd_admitted_total": 8,
+      "ncd_count_total": 41,
+      "transfer_mean": 0.6614583333333334,
+      "transfer_compounding_mean": 0.5625,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_admitted": 1.0,
+      "latent_ops_admitted": 2.0,
+      "cost_units_mean": 1810616114.5,
+      "cost_per_solved_mean": 21968587.473772857,
+      "wall_s_mean": 24.587000000000003
+    },
+    "SHUFFLED_DIAG_SYNTH": {
+      "held_mean": 0.5,
+      "held_late": 0.3854166666666667,
+      "ncd_admit_rate": 0.1127913752913753,
+      "ncd_repair_rate": 0.06923076923076923,
+      "ncd_repaired_total": 2,
+      "ncd_admitted_total": 4,
+      "ncd_count_total": 41,
+      "transfer_mean": 0.6614583333333334,
+      "transfer_compounding_mean": 0.5625,
+      "transfer_ncd_repair_rate": 0.375,
+      "synthesized_ops_admitted": 1.0,
+      "latent_ops_admitted": 2.25,
+      "cost_units_mean": 1629111286.0,
+      "cost_per_solved_mean": 20287091.43227497,
+      "wall_s_mean": 22.4115
+    },
+    "COMPUTE_MATCHED_2X_FROZEN": {
+      "held_mean": 0.4791666666666667,
+      "held_late": 0.3697916666666667,
+      "ncd_admit_rate": 0.0,
+      "ncd_repair_rate": 0.0,
+      "ncd_repaired_total": 0,
+      "ncd_admitted_total": 0,
+      "ncd_count_total": 55,
+      "transfer_mean": 0.6614583333333334,
+      "transfer_compounding_mean": 0.5625,
+      "transfer_ncd_repair_rate": 0.0,
+      "synthesized_ops_admitted": 0.0,
+      "latent_ops_admitted": 0.0,
+      "cost_units_mean": 1735888894.5,
+      "cost_per_solved_mean": 21304628.326463535,
+      "wall_s_mean": 22.51125
+    }
+  },
+  "paired_deltas": {
+    "FULL vs HUMAN (held_mean)": {
+      "mean": 0.058333333333333334,
+      "sd": 0.043567742059328105,
+      "est_n_80": 5
+    },
+    "FULL vs HUMAN (held_late)": {
+      "mean": 0.08854166666666667,
+      "sd": 0.06883412361666322,
+      "est_n_80": 5
+    },
+    "FULL vs HUMAN (ncd_admit_rate)": {
+      "mean": 0.36883116883116884,
+      "sd": 0.2941608611710572,
+      "est_n_80": 5
+    },
+    "FULL vs HUMAN (ncd_repair_rate)": {
+      "mean": 0.27792207792207796,
+      "sd": 0.27707521580291816,
+      "est_n_80": 8
+    },
+    "FULL vs HUMAN (transfer_mean)": {
+      "mean": -0.005208333333333343,
+      "sd": 0.010416666666666687,
+      "est_n_80": 1
+    },
+    "FULL vs HUMAN (transfer_ncd)": {
+      "mean": 0.25,
+      "sd": 0.5,
+      "est_n_80": 32
+    },
+    "FULL vs FROZEN_8 (held_mean)": {
+      "mean": 0.0791666666666667,
+      "sd": 0.05204164998665331,
+      "est_n_80": 4
+    },
+    "FULL vs COMPUTE_2X (held_mean)": {
+      "mean": 0.060416666666666674,
+      "sd": 0.05946326285724345,
+      "est_n_80": 8
+    },
+    "FULL vs RANDOM (held_mean)": {
+      "mean": 0.0062500000000000056,
+      "sd": 0.04583333333333335,
+      "est_n_80": 7
+    },
+    "FULL vs SHUFFLED (held_mean)": {
+      "mean": 0.039583333333333345,
+      "sd": 0.035600015605489706,
+      "est_n_80": 4
+    },
+    "FULL vs SHUFFLED (ncd_repair)": {
+      "mean": 0.24440559440559442,
+      "sd": 0.26232725745602803,
+      "est_n_80": 10
+    },
+    "FULL vs RESET (held_late)": {
+      "mean": 0.06770833333333334,
+      "sd": 0.0622099752332254,
+      "est_n_80": 7
+    },
+    "FULL vs RESET (transfer_mean)": {
+      "mean": -0.005208333333333343,
+      "sd": 0.010416666666666687,
+      "est_n_80": 1
+    }
+  }
+}
