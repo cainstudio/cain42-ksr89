@@ -1,0 +1,32 @@
+{
+ "schema": "cain42.ksr89.final_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "mode": "exploratory mechanism test (factorisation of the per-task polynomial into a shared operator)",
+ "question": "can the operator shared across tasks be recovered by isolating the argument it composes with?",
+ "result": {
+  "tasks_factored": 5,
+  "distinct_partition_profiles": 2,
+  "identical_under_row_col_permutation_and_relabelling": 0,
+  "pairs_compared": 3
+ },
+ "verdicts": {
+  "1_argument_isolation": [
+   "PASS",
+   "5 tasks factored: the l-dependence is quadratic and the argument coefficient isolates a 5-level operator"
+  ],
+  "2_shared_identity_recovered": [
+   "FAIL",
+   "0/3 task pairs matched under row/column permutation and value relabelling"
+  ],
+  "3_reusable_operator": [
+   "FAIL",
+   "identity not recovered, so no reusable operator"
+  ],
+  "4_recursive_gain": [
+   "FAIL",
+   "no transfer, no inheritance of a shared operator"
+  ]
+ },
+ "interpretation": "argument isolation works, identity does not: the per-task polynomial exposes the composed argument but not, by itself, the shared operator. Recovering the shared object needs joint factorisation across tasks with the argument map as a latent variable, which this test did not solve.",
+ "generated_at": "2026-12-06T15:45:43.948129+00:00"
+}
