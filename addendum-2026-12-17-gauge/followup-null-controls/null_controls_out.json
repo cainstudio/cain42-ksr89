@@ -1,0 +1,350 @@
+{
+ "note": "Claude-session analysis, not a CAIN discovery. Matches counted only when at least one table has nonzero interaction.",
+ "seed": 20261217,
+ "groups": [
+  "G2_perm_gauge",
+  "G2T_perm_transpose_gauge",
+  "G3_perm_transpose_gauge_scale"
+ ],
+ "controls": {
+  "REAL_KSR89": {
+   "G2_perm_gauge": {
+    "tables": 5,
+    "pairs": 10,
+    "nontrivial_pairs": 10,
+    "nontrivial_matches": 3,
+    "match_rate": 0.3,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "0": 1,
+     "1": 4
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 5,
+    "pairs": 10,
+    "nontrivial_pairs": 10,
+    "nontrivial_matches": 3,
+    "match_rate": 0.3,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "0": 1,
+     "1": 4
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 5,
+    "pairs": 10,
+    "nontrivial_pairs": 10,
+    "nontrivial_matches": 3,
+    "match_rate": 0.3,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "0": 1,
+     "1": 4
+    }
+   }
+  },
+  "UNIFORM_RANDOM": {
+   "G2_perm_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "3": 33,
+     "4": 87
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "3": 33,
+     "4": 87
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "3": 33,
+     "4": 87
+    }
+   }
+  },
+  "CELL_SHUFFLED_REAL": {
+   "G2_perm_gauge": {
+    "tables": 120,
+    "pairs": 5760,
+    "nontrivial_pairs": 5760,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "3": 30,
+     "4": 90
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 120,
+    "pairs": 5760,
+    "nontrivial_pairs": 5760,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "3": 30,
+     "4": 90
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 120,
+    "pairs": 5760,
+    "nontrivial_pairs": 5760,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "3": 30,
+     "4": 90
+    }
+   }
+  },
+  "ROW_MIXED_ACROSS_TASKS": {
+   "G2_perm_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 105,
+    "match_rate": 0.0147,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "0": 1,
+     "1": 16,
+     "2": 103
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 105,
+    "match_rate": 0.0147,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "0": 1,
+     "1": 16,
+     "2": 103
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 249,
+    "match_rate": 0.0349,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "0": 1,
+     "1": 16,
+     "2": 103
+    }
+   }
+  },
+  "CONSTANT": {
+   "G2_perm_gauge": {
+    "tables": 5,
+    "pairs": 10,
+    "nontrivial_pairs": 0,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 10,
+    "rank_histogram": {
+     "0": 5
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 5,
+    "pairs": 10,
+    "nontrivial_pairs": 0,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 10,
+    "rank_histogram": {
+     "0": 5
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 5,
+    "pairs": 10,
+    "nontrivial_pairs": 0,
+    "nontrivial_matches": 0,
+    "match_rate": 0.0,
+    "trivial_zero_interaction_pairs": 10,
+    "rank_histogram": {
+     "0": 5
+    }
+   }
+  },
+  "RANK1_BIJECTIVE_MAPS": {
+   "G2_perm_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 7140,
+    "match_rate": 1.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 120
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 7140,
+    "match_rate": 1.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 120
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 7140,
+    "match_rate": 1.0,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 120
+    }
+   }
+  },
+  "RANK1_ANY_MAPS": {
+   "G2_perm_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 96,
+    "match_rate": 0.0134,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 120
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 180,
+    "match_rate": 0.0252,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 120
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 665,
+    "match_rate": 0.0931,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 120
+    }
+   }
+  },
+  "POLY_TOTAL_DEG_LE_2": {
+   "G2_perm_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 6840,
+    "nontrivial_matches": 4465,
+    "match_rate": 0.6528,
+    "trivial_zero_interaction_pairs": 300,
+    "rank_histogram": {
+     "0": 25,
+     "1": 95
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 6840,
+    "nontrivial_matches": 4465,
+    "match_rate": 0.6528,
+    "trivial_zero_interaction_pairs": 300,
+    "rank_histogram": {
+     "0": 25,
+     "1": 95
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 6840,
+    "nontrivial_matches": 4465,
+    "match_rate": 0.6528,
+    "trivial_zero_interaction_pairs": 300,
+    "rank_histogram": {
+     "0": 25,
+     "1": 95
+    }
+   }
+  },
+  "POLY_TOTAL_DEG_LE_4": {
+   "G2_perm_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 125,
+    "match_rate": 0.0175,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 2,
+     "2": 59,
+     "3": 59
+    }
+   },
+   "G2T_perm_transpose_gauge": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 183,
+    "match_rate": 0.0256,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 2,
+     "2": 59,
+     "3": 59
+    }
+   },
+   "G3_perm_transpose_gauge_scale": {
+    "tables": 120,
+    "pairs": 7140,
+    "nontrivial_pairs": 7140,
+    "nontrivial_matches": 458,
+    "match_rate": 0.0641,
+    "trivial_zero_interaction_pairs": 0,
+    "rank_histogram": {
+     "1": 2,
+     "2": 59,
+     "3": 59
+    }
+   }
+  }
+ }
+}
