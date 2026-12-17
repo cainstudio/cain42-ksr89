@@ -1,0 +1,30 @@
+Z5:1:train:3 nonzero after gauge: 16 /25  GF(5) rank of interaction: 1
+    [0, 0, 0, 0, 0]
+    [0, 1, 2, 3, 4]
+    [0, 2, 4, 1, 3]
+    [0, 3, 1, 4, 2]
+    [0, 4, 3, 2, 1]
+Z5:2:train:4 nonzero after gauge: 16 /25  GF(5) rank of interaction: 1
+    [0, 0, 0, 0, 0]
+    [0, 1, 2, 3, 4]
+    [0, 2, 4, 1, 3]
+    [0, 3, 1, 4, 2]
+    [0, 4, 3, 2, 1]
+Z5:3:train:0 nonzero after gauge: 16 /25  GF(5) rank of interaction: 1
+    [0, 0, 0, 0, 0]
+    [0, 1, 2, 3, 4]
+    [0, 2, 4, 1, 3]
+    [0, 3, 1, 4, 2]
+    [0, 4, 3, 2, 1]
+Z5:3:train:5 nonzero after gauge: 12 /25  GF(5) rank of interaction: 1
+    [0, 0, 0, 0, 0]
+    [0, 4, 3, 2, 1]
+    [0, 4, 3, 2, 1]
+    [0, 0, 0, 0, 0]
+    [0, 2, 4, 1, 3]
+Z5:3:train:1 nonzero after gauge: 0 /25  GF(5) rank of interaction: 0
+    [0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0]

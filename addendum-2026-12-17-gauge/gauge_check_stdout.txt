@@ -1,0 +1,4 @@
+G0 perm+bijection (KSR-89 group, no transpose): 0/10 []
+G1 perm+transpose+bijection: 0/10 []
+G2 perm+transpose+additive row/col gauge: 3/10 ['Z5:1:train:3~Z5:2:train:4', 'Z5:1:train:3~Z5:3:train:0', 'Z5:2:train:4~Z5:3:train:0']
+G3 perm+transpose+additive gauge+scale: 3/10 ['Z5:1:train:3~Z5:2:train:4', 'Z5:1:train:3~Z5:3:train:0', 'Z5:2:train:4~Z5:3:train:0']

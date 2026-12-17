@@ -12,3 +12,7 @@ So the system can see the operator's *effect* but not recover the *same object* 
 there is no reuse, no inheritance, no compounding. True RSI is **not established**.
 
 The remaining problem: joint factorisation with the per-task argument map as a latent variable.
+
+## Addendum, 17 December 2026 (exploratory)
+
+A re-analysis of `KSR89_GAUGE_IDENTITY.json` finds that, if operators may also differ by terms that depend on one argument alone (an additive gauge), 3 of 10 task pairs match: three tasks from generations 1-3 reduce to multiplication mod 5. This is after the fact, not preregistered, and not a CAIN discovery. Reuse is not shown. The KSR-89 verdicts are unchanged. [Details and scripts](addendum-2026-12-17-gauge/README.md)

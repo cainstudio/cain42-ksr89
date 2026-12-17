@@ -1,0 +1,83 @@
+{
+ "tasks": [
+  "Z5:1:train:3",
+  "Z5:2:train:4",
+  "Z5:3:train:0",
+  "Z5:3:train:5",
+  "Z5:3:train:1"
+ ],
+ "groups": {
+  "G0 perm+bijection (KSR-89 group, no transpose)": {
+   "matching_pairs": 0,
+   "of": 10,
+   "pairs": {
+    "Z5:1:train:3~Z5:2:train:4": false,
+    "Z5:1:train:3~Z5:3:train:0": false,
+    "Z5:1:train:3~Z5:3:train:5": false,
+    "Z5:1:train:3~Z5:3:train:1": false,
+    "Z5:2:train:4~Z5:3:train:0": false,
+    "Z5:2:train:4~Z5:3:train:5": false,
+    "Z5:2:train:4~Z5:3:train:1": false,
+    "Z5:3:train:0~Z5:3:train:5": false,
+    "Z5:3:train:0~Z5:3:train:1": false,
+    "Z5:3:train:5~Z5:3:train:1": false
+   },
+   "degenerate_tasks": []
+  },
+  "G1 perm+transpose+bijection": {
+   "matching_pairs": 0,
+   "of": 10,
+   "pairs": {
+    "Z5:1:train:3~Z5:2:train:4": false,
+    "Z5:1:train:3~Z5:3:train:0": false,
+    "Z5:1:train:3~Z5:3:train:5": false,
+    "Z5:1:train:3~Z5:3:train:1": false,
+    "Z5:2:train:4~Z5:3:train:0": false,
+    "Z5:2:train:4~Z5:3:train:5": false,
+    "Z5:2:train:4~Z5:3:train:1": false,
+    "Z5:3:train:0~Z5:3:train:5": false,
+    "Z5:3:train:0~Z5:3:train:1": false,
+    "Z5:3:train:5~Z5:3:train:1": false
+   },
+   "degenerate_tasks": []
+  },
+  "G2 perm+transpose+additive row/col gauge": {
+   "matching_pairs": 3,
+   "of": 10,
+   "pairs": {
+    "Z5:1:train:3~Z5:2:train:4": true,
+    "Z5:1:train:3~Z5:3:train:0": true,
+    "Z5:1:train:3~Z5:3:train:5": false,
+    "Z5:1:train:3~Z5:3:train:1": false,
+    "Z5:2:train:4~Z5:3:train:0": true,
+    "Z5:2:train:4~Z5:3:train:5": false,
+    "Z5:2:train:4~Z5:3:train:1": false,
+    "Z5:3:train:0~Z5:3:train:5": false,
+    "Z5:3:train:0~Z5:3:train:1": false,
+    "Z5:3:train:5~Z5:3:train:1": false
+   },
+   "degenerate_tasks": [
+    "Z5:3:train:1"
+   ]
+  },
+  "G3 perm+transpose+additive gauge+scale": {
+   "matching_pairs": 3,
+   "of": 10,
+   "pairs": {
+    "Z5:1:train:3~Z5:2:train:4": true,
+    "Z5:1:train:3~Z5:3:train:0": true,
+    "Z5:1:train:3~Z5:3:train:5": false,
+    "Z5:1:train:3~Z5:3:train:1": false,
+    "Z5:2:train:4~Z5:3:train:0": true,
+    "Z5:2:train:4~Z5:3:train:5": false,
+    "Z5:2:train:4~Z5:3:train:1": false,
+    "Z5:3:train:0~Z5:3:train:5": false,
+    "Z5:3:train:0~Z5:3:train:1": false,
+    "Z5:3:train:5~Z5:3:train:1": false
+   },
+   "degenerate_tasks": [
+    "Z5:3:train:1"
+   ]
+  }
+ }
+}
